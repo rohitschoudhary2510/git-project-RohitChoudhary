@@ -14,3 +14,8 @@ I am a student at upgrad school of technology
 
 -max ki mausi (this is abran)
 -pandit bhadwa (this is rishab)
+
+## social links
+
+-github: rohitchoudharu630
+-linkdin: rohit choudhary
