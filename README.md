@@ -9,3 +9,8 @@ I am a student at upgrad school of technology
 -communication
 -problem solving
 -git basics
+
+## Projects
+
+-max ki mausi (this is abran)
+-pandit bhadwa (this is rishab)
