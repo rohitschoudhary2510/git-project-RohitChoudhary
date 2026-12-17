@@ -12,8 +12,6 @@ I am a student at upgrad school of technology
 
 ## Projects
 
--max ki mausi (this is abran)
--pandit bhadwa (this is rishab)
 
 ## Contact
 
